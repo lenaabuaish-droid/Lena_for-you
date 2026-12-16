@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lena | منتجات طبيعية وعناية بالبشرة</title>
+<meta name="description" content="Lena for you: منتجات طبيعية وعناية بالبشرة من الأردن.">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+:root{
+  --gold:#B88A3E; --gold-dark:#7A5622; --gold-light:#E4C98C;
+  --cream:#F7F0E6; --ivory:#FFFBF5; --ink:#2B2013; --mocha:#3A2A18;
+}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:'Cairo',sans-serif;background:var(--ivory);color:var(--ink)}
+.gold-text{background:linear-gradient(135deg,#8A6428,#D8B568 50%,#8A6428);-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.75rem 1.6rem;border-radius:999px;font-weight:700;transition:.25s;cursor:pointer;border:1.5px solid transparent}
+.btn-gold{background:linear-gradient(135deg,#9C6F2C,#D8B568 55%,#A57A32);color:#fff;box-shadow:0 6px 18px rgba(138,100,40,.28)}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(138,100,40,.38)}
+.btn-line{border-color:var(--gold);color:var(--gold-dark);background:transparent}
+.btn-line:hover{background:var(--gold);color:#fff}
+.btn:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.hero{background:radial-gradient(circle at 25% 30%,rgba(228,201,140,.35),transparent 55%),linear-gradient(160deg,#FFF9EF,#F2E6D2)}
+.section{padding:5rem 1.25rem}
+.wrap{max-width:1120px;margin:0 auto}
+.title{font-size:clamp(1.7rem,4vw,2.4rem);font-weight:900;color:var(--mocha)}
+.rule{width:64px;height:3px;background:var(--gold);border-radius:3px;margin:.8rem auto 0}
+.card{background:#fff;border:1px solid rgba(184,138,62,.25);border-radius:22px;padding:2rem;box-shadow:0 8px 28px rgba(90,60,20,.07)}
+.stat{background:rgba(255,255,255,.06);border:1px solid rgba(228,201,140,.35);border-radius:18px;padding:1.6rem 1rem;text-align:center}
+.chip{padding:.45rem 1.2rem;border-radius:999px;border:1.5px solid var(--gold-light);color:var(--gold-dark);font-weight:600;cursor:pointer;background:#fff;transition:.2s}
+.chip.active,.chip:hover{background:var(--gold);color:#fff;border-color:var(--gold)}
+.work{border-radius:20px;overflow:hidden;background:#fff;border:1px solid rgba(184,138,62,.25);transition:.3s}
+.work.hide{display:none}
+.work .art{height:190px;display:grid;place-items:center;font-size:3.5rem}
+.field{width:100%;padding:.85rem 1.1rem;border-radius:14px;border:1.5px solid #E3D3B5;background:#fff;font-family:inherit}
+.field:focus{border-color:var(--gold)}
+.logo-img{height:46px;width:auto;object-fit:contain}
+.hero-word{animation:rise 1s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero-word{animation:none}.btn,.work{transition:none}}
+</style>
+</head>
+<body>
+
+<!-- الهيدر -->
+<header class="sticky top-0 z-50 backdrop-blur bg-[rgba(255,251,245,.92)] border-b border-[rgba(184,138,62,.25)]">
+  <div class="wrap flex items-center justify-between px-4 py-2">
+    <a href="#home" aria-label="Lena"><img src="logo.png" alt="Lena" class="logo-img"></a>
+    <nav class="hidden md:flex gap-7 font-semibold text-[var(--mocha)]">
+      <a href="#home" class="hover:text-[var(--gold)]">الرئيسية</a>
+      <a href="#about" class="hover:text-[var(--gold)]">من نحن</a>
+      <a href="#services" class="hover:text-[var(--gold)]">خدماتنا</a>
+      <a href="#works" class="hover:text-[var(--gold)]">أعمالنا</a>
+      <a href="#reviews" class="hover:text-[var(--gold)]">آراء العملاء</a>
+    </nav>
+    <div class="flex items-center gap-2">
+      <a href="#contact" class="btn btn-gold !py-2 !px-5 text-sm">تواصل معنا</a>
+      <button id="menuBtn" class="md:hidden p-2 text-[var(--gold-dark)]" aria-label="القائمة" aria-expanded="false">
+        <svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h18M4 13h18M4 19h18"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav id="mobileNav" class="hidden md:hidden flex-col px-6 pb-4 gap-3 font-semibold text-[var(--mocha)]">
+    <a href="#home">الرئيسية</a><a href="#about">من نحن</a><a href="#services">خدماتنا</a><a href="#works">أعمالنا</a><a href="#reviews">آراء العملاء</a>
+  </nav>
+</header>
+
+<!-- البانر الرئيسي -->
+<section id="home" class="hero section !pt-16 !pb-20">
+  <div class="wrap grid md:grid-cols-2 gap-10 items-center">
+    <div>
+      <span class="inline-block px-4 py-1 rounded-full text-sm font-semibold border border-[var(--gold-light)] text-[var(--gold-dark)] bg-white/70">منتجات طبيعية من الأردن</span>
+      <h1 class="hero-word text-4xl md:text-6xl font-black leading-tight mt-5 text-[var(--mocha)]">Lena <span class="gold-text">for you</span></h1>
+      <p class="mt-5 text-lg leading-8 max-w-md text-[#5b4a33]">منتجات طبيعية وعناية بالبشرة، مختارة بعناية لتمنح بشرتك صفاءً وإشراقة تليق بك.</p>
+      <div class="flex flex-wrap gap-3 mt-8">
+        <a href="https://wa.me/962791704336" target="_blank" rel="noopener" class="btn btn-gold">تواصل معنا</a>
+        <a href="#services" class="btn btn-line">استكشفي خدماتنا</a>
+      </div>
+    </div>
+    <div class="flex justify-center">
+      <div class="relative w-72 h-72 md:w-96 md:h-96 rounded-full grid place-items-center" style="background:radial-gradient(circle,#fff,#F0DFC0 70%);box-shadow:0 20px 60px rgba(138,100,40,.25),inset 0 0 0 10px rgba(255,255,255,.6)">
+        <img src="logo.png" alt="شعار Lena" class="w-4/5 h-auto object-contain">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- شركاء النجاح -->
+<section class="py-10 px-5" style="background:var(--mocha)">
+  <div class="wrap text-center">
+    <p class="font-bold mb-6 gold-text text-lg">شركاء النجاح</p>
+    <div class="grid grid-cols-2 md:grid-cols-5 gap-4 text-[var(--gold-light)] font-semibold">
+      <div class="py-3 rounded-xl border border-[rgba(228,201,140,.3)]">🌿 مزارع الأعشاب</div>
+      <div class="py-3 rounded-xl border border-[rgba(228,201,140,.3)]">🍯 منتجو العسل</div>
+      <div class="py-3 rounded-xl border border-[rgba(228,201,140,.3)]">🫒 معاصر الزيوت</div>
+      <div class="py-3 rounded-xl border border-[rgba(228,201,140,.3)]">📦 شركات التغليف</div>
+      <div class="py-3 rounded-xl border border-[rgba(228,201,140,.3)] col-span-2 md:col-span-1">🚚 شركات التوصيل</div>
+    </div>
+  </div>
+</section>
+
+<!-- من نحن -->
+<section id="about" class="section" style="background:var(--cream)">
+  <div class="wrap grid md:grid-cols-2 gap-12 items-center">
+    <div class="card text-center">
+      <img src="logo.png" alt="Lena" class="mx-auto w-3/4 max-w-xs h-auto">
+      <p class="mt-4 text-xl font-bold gold-text">for you</p>
+    </div>
+    <div>
+      <h2 class="title">Lena، من أجلك أنتِ</h2>
+      <p class="mt-4 leading-8 text-[#5b4a33]">نقدّم منتجات طبيعية ومستحضرات للعناية بالبشرة، نختار مكوناتها بعناية لتناسب احتياجات بشرتك اليومية.</p>
+      <ul class="mt-6 space-y-3 font-semibold text-[var(--mocha)]">
+        <li class="flex gap-3"><span class="text-[var(--gold)]">✔</span> مكونات طبيعية مختارة بعناية</li>
+        <li class="flex gap-3"><span class="text-[var(--gold)]">✔</span> عناية تناسب مختلف أنواع البشرة</li>
+        <li class="flex gap-3"><span class="text-[var(--gold)]">✔</span> تغليف أنيق يصلح للهدايا</li>
+        <li class="flex gap-3"><span class="text-[var(--gold)]">✔</span> توصيل داخل الأردن ودعم عبر الواتساب</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- خدماتنا -->
+<section id="services" class="section">
+  <div class="wrap text-center">
+    <h2 class="title">خدماتنا</h2><div class="rule"></div>
+    <p class="mt-4 text-[#5b4a33]">قسمان يغطيان احتياجك من الطبيعة إلى بشرتك</p>
+    <div class="grid md:grid-cols-2 gap-6 mt-10 text-right">
+      <article class="card">
+        <div class="w-14 h-14 rounded-2xl grid place-items-center text-3xl mb-4" style="background:linear-gradient(135deg,#9C6F2C,#E4C98C)">🌿</div>
+        <h3 class="text-xl font-extrabold text-[var(--mocha)]">منتجات طبيعية</h3>
+        <p class="mt-2 leading-7 text-[#5b4a33]">زيوت وأعشاب ومستخلصات طبيعية للاستخدام اليومي، بعيداً عن الإضافات غير الضرورية.</p>
+      </article>
+      <article class="card">
+        <div class="w-14 h-14 rounded-2xl grid place-items-center text-3xl mb-4" style="background:linear-gradient(135deg,#9C6F2C,#E4C98C)">✨</div>
+        <h3 class="text-xl font-extrabold text-[var(--mocha)]">العناية بالبشرة</h3>
+        <p class="mt-2 leading-7 text-[#5b4a33]">منتجات للتنظيف والترطيب والتغذية، تمنح بشرتك نضارة وإشراقة.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- الإحصائيات -->
+<section class="section !py-14" style="background:var(--mocha)">
+  <div class="wrap grid grid-cols-2 md:grid-cols-4 gap-4">
+    <div class="stat"><div class="text-4xl font-black gold-text"><span data-n="1200">0</span>+</div><p class="text-[var(--gold-light)] mt-1">عميلة سعيدة</p></div>
+    <div class="stat"><div class="text-4xl font-black gold-text"><span data-n="30">0</span>+</div><p class="text-[var(--gold-light)] mt-1">منتج طبيعي</p></div>
+    <div class="stat"><div class="text-4xl font-black gold-text"><span data-n="4">0</span>+</div><p class="text-[var(--gold-light)] mt-1">سنوات خبرة</p></div>
+    <div class="stat"><div class="text-4xl font-black gold-text"><span data-n="97">0</span>%</div><p class="text-[var(--gold-light)] mt-1">نسبة الرضا</p></div>
+  </div>
+</section>
+
+<!-- أحدث الأعمال -->
+<section id="works" class="section" style="background:var(--cream)">
+  <div class="wrap text-center">
+    <h2 class="title">أحدث أعمالنا</h2><div class="rule"></div>
+    <div class="flex flex-wrap justify-center gap-2 mt-8" id="filters">
+      <button class="chip active" data-f="all">الكل</button>
+      <button class="chip" data-f="natural">منتجات طبيعية</button>
+      <button class="chip" data-f="skin">العناية بالبشرة</button>
+    </div>
+    <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-6 mt-10" id="grid">
+      <div class="work" data-c="natural"><div class="art" style="background:linear-gradient(135deg,#EAD8B2,#F8EDD6)">🍯</div><div class="p-4 text-right"><span class="text-xs font-bold text-[var(--gold-dark)]">منتجات طبيعية</span><h3 class="font-extrabold mt-1">مجموعة العسل والأعشاب</h3></div></div>
+      <div class="work" data-c="skin"><div class="art" style="background:linear-gradient(135deg,#F3DFCB,#FFF3E4)">🧴</div><div class="p-4 text-right"><span class="text-xs font-bold text-[var(--gold-dark)]">العناية بالبشرة</span><h3 class="font-extrabold mt-1">سيروم الإشراقة</h3></div></div>
+      <div class="work" data-c="natural"><div class="art" style="background:linear-gradient(135deg,#DCE3C4,#F4F1DC)">🫒</div><div class="p-4 text-right"><span class="text-xs font-bold text-[var(--gold-dark)]">منتجات طبيعية</span><h3 class="font-extrabold mt-1">زيوت طبيعية مضغوطة</h3></div></div>
+      <div class="work" data-c="skin"><div class="art" style="background:linear-gradient(135deg,#F0D9D0,#FBEDE6)">🌸</div><div class="p-4 text-right"><span class="text-xs font-bold text-[var(--gold-dark)]">العناية بالبشرة</span><h3 class="font-extrabold mt-1">كريم الترطيب اليومي</h3></div></div>
+      <div class="work" data-c="skin"><div class="art" style="background:linear-gradient(135deg,#E8DCC0,#FAF2DF)">🧼</div><div class="p-4 text-right"><span class="text-xs font-bold text-[var(--gold-dark)]">العناية بالبشرة</span><h3 class="font-extrabold mt-1">غسول لطيف للوجه</h3></div></div>
+      <div class="work" data-c="natural"><div class="art" style="background:linear-gradient(135deg,#E3D2B0,#F6EAD0)">🎁</div><div class="p-4 text-right"><span class="text-xs font-bold text-[var(--gold-dark)]">منتجات طبيعية</span><h3 class="font-extrabold mt-1">بوكس هدايا Lena</h3></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- آراء العملاء -->
+<section id="reviews" class="section">
+  <div class="wrap text-center">
+    <h2 class="title">آراء عميلاتنا</h2><div class="rule"></div>
+    <div class="grid md:grid-cols-3 gap-6 mt-10 text-right">
+      <div class="card"><div class="text-[var(--gold)] text-lg">★★★★★</div><p class="mt-3 leading-7 text-[#5b4a33]">لاحظت فرقاً واضحاً في نضارة بشرتي بعد أسابيع من الاستخدام، والرائحة طبيعية ولطيفة.</p><p class="mt-4 font-extrabold">ريم الخطيب</p><p class="text-sm text-[#8a7658]">عمّان</p></div>
+      <div class="card"><div class="text-[var(--gold)] text-lg">★★★★★</div><p class="mt-3 leading-7 text-[#5b4a33]">التغليف راقٍ جداً وكان هدية ممتازة. التوصيل سريع والتواصل عبر الواتساب سهل.</p><p class="mt-4 font-extrabold">دانا المصري</p><p class="text-sm text-[#8a7658]">إربد</p></div>
+      <div class="card"><div class="text-[var(--gold)] text-lg">★★★★★</div><p class="mt-3 leading-7 text-[#5b4a33]">منتجات مريحة لبشرتي الحساسة، وأقدّر أنها طبيعية وبمكونات واضحة.</p><p class="mt-4 font-extrabold">لجين حداد</p><p class="text-sm text-[#8a7658]">الزرقاء</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- التواصل -->
+<section id="contact" class="section" style="background:var(--cream)">
+  <div class="wrap grid md:grid-cols-2 gap-10 items-start">
+    <div>
+      <h2 class="title">تواصلي معنا</h2>
+      <p class="mt-3 leading-7 text-[#5b4a33]">أرسلي رسالتك وسنرد عليك عبر الواتساب في أقرب وقت.</p>
+      <ul class="mt-6 space-y-4 font-semibold text-[var(--mocha)]">
+        <li class="flex gap-3 items-center"><span class="text-xl">📞</span><a href="tel:+962791704336" dir="ltr">+962 79 170 4336</a></li>
+        <li class="flex gap-3 items-center"><span class="text-xl">✉️</span><a href="mailto:lenaabuaish@gmail.com">lenaabuaish@gmail.com</a></li>
+        <li class="flex gap-3 items-center"><span class="text-xl">📍</span><span>الأردن</span></li>
+      </ul>
+      <a href="https://wa.me/962791704336" target="_blank" rel="noopener" class="btn btn-gold mt-7">تواصل عبر واتساب</a>
+    </div>
+    <form id="form" class="card space-y-4" novalidate>
+      <label class="block"><span class="font-bold text-sm">الاسم</span><input id="fn" class="field mt-1" required autocomplete="name"></label>
+      <label class="block"><span class="font-bold text-sm">رقم الهاتف</span><input id="fp" class="field mt-1" dir="ltr" inputmode="tel" autocomplete="tel"></label>
+      <label class="block"><span class="font-bold text-sm">رسالتك</span><textarea id="fm" rows="4" class="field mt-1" required></textarea></label>
+      <p id="err" class="text-sm text-red-700 hidden">اكتبي الاسم والرسالة قبل الإرسال.</p>
+      <button type="submit" class="btn btn-gold w-full">أرسلي عبر واتساب</button>
+    </form>
+  </div>
+</section>
+
+<!-- الفوتر -->
+<footer style="background:var(--mocha)" class="text-[var(--gold-light)] px-5 pt-12 pb-6">
+  <div class="wrap grid md:grid-cols-3 gap-8">
+    <div>
+      <div class="inline-block bg-[var(--ivory)] rounded-2xl p-3"><img src="logo.png" alt="Lena" class="logo-img"></div>
+      <p class="mt-4 leading-7 text-sm opacity-90">Lena for you: منتجات طبيعية وعناية بالبشرة.</p>
+    </div>
+    <div>
+      <h4 class="font-extrabold mb-3">روابط سريعة</h4>
+      <ul class="space-y-2 text-sm"><li><a href="#home">الرئيسية</a></li><li><a href="#about">من نحن</a></li><li><a href="#services">خدماتنا</a></li><li><a href="#works">أعمالنا</a></li><li><a href="#contact">تواصل معنا</a></li></ul>
+    </div>
+    <div>
+      <h4 class="font-extrabold mb-3">تواصل</h4>
+      <ul class="space-y-2 text-sm"><li dir="ltr" class="text-right">+962 79 170 4336</li><li>lenaabuaish@gmail.com</li><li>الأردن</li></ul>
+    </div>
+  </div>
+  <p class="text-center text-xs opacity-70 mt-10 pt-5 border-t border-[rgba(228,201,140,.25)]">© 2026 Lena. جميع الحقوق محفوظة.</p>
+</footer>
+
+<script>
+// قائمة الجوال
+const mb=document.getElementById('menuBtn'),mn=document.getElementById('mobileNav');
+mb.addEventListener('click',()=>{const o=mn.classList.toggle('hidden');mn.classList.toggle('flex',!o);mb.setAttribute('aria-expanded',String(!o))});
+mn.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{mn.classList.add('hidden');mn.classList.remove('flex')}));
+// فلتر الأعمال
+const chips=document.querySelectorAll('.chip'),items=document.querySelectorAll('.work');
+chips.forEach(c=>c.addEventListener('click',()=>{
+  chips.forEach(x=>x.classList.remove('active'));c.classList.add('active');
+  items.forEach(w=>w.classList.toggle('hide',c.dataset.f!=='all'&&w.dataset.c!==c.dataset.f));
+}));
+// عدّاد الأرقام
+const io=new IntersectionObserver(es=>es.forEach(e=>{
+  if(!e.isIntersecting)return;io.unobserve(e.target);
+  const t=+e.target.dataset.n,s=performance.now();
+  (function f(n){const p=Math.min((n-s)/1400,1);e.target.textContent=Math.round(t*p).toLocaleString('en');if(p<1)requestAnimationFrame(f)})(s);
+}),{threshold:.6});
+document.querySelectorAll('[data-n]').forEach(el=>io.observe(el));
+// نموذج التواصل -> واتساب
+document.getElementById('form').addEventListener('submit',e=>{
+  e.preventDefault();
+  const n=fn.value.trim(),p=fp.value.trim(),m=fm.value.trim(),err=document.getElementById('err');
+  if(!n||!m){err.classList.remove('hidden');return}
+  err.classList.add('hidden');
+  const txt=`مرحباً Lena، أنا ${n}${p?' ('+p+')':''}\n${m}`;
+  window.open('https://wa.me/962791704336?text='+encodeURIComponent(txt),'_blank','noopener');
+});
+</script>
+</body>
+</html>
